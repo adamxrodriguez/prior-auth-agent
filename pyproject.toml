@@ -1,0 +1,11 @@
+[project]
+name = "priorauth"
+version = "0.1.0"
+description = "A prior authorization agent that gathers evidence, cites the policy, and sends every doubtful case to a person. Made-up patients only."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[tool.setuptools]
+packages = ["priorauth"]

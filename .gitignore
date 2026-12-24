@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# Decisions recorded on the reviewer's screen stay on your computer
+work/
